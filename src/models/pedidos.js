@@ -1,5 +1,3 @@
-// src/models/pedidos.js
-
 export const pedidos = [
     { 
         id: 1, 

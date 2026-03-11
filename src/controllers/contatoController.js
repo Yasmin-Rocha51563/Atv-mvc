@@ -4,7 +4,7 @@ export const listarContatos = (req, res) => res.json(contatos);
 
 export const criarContato = (req, res) => {
     const { nome, telefone, email } = req.body;
-    // Validação básica conforme solicitado no exercício
+   
     if (!nome || !telefone) {
         return res.status(400).json({ mensagem: "nome e telefone foram enviados, retornando status 400 com mensagem de erro quando ausentes." });
     }
